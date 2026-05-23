@@ -292,7 +292,78 @@ DOCUMENTS = [
             "source": "NVIDIA Developer Blog",
             "year": 2023,
         },
+    },    
+    # ─ SPORTS (5 docs) ─────────────────────────────────
+    {
+        "id": "sports_001",
+        "text": (
+            "Football, known as soccer in North America, is the world's most popular sport with over "
+            "4 billion fans globally. The FIFA World Cup, held every four years, is the most-watched "
+            "sporting event on Earth. Brazil holds the record with five World Cup titles."
+        ),
+        "metadata": {
+            "title": "Football",
+            "category": "Sports",
+            "source": "FIFA",
+            "year": 2022,
+        },
+    },
+    {
+        "id": "sports_002",
+        "text": (
+            "Basketball was invented in 1891 by James Naismith in Springfield, Massachusetts. "
+            "The NBA is the premier professional league, featuring 30 teams across the USA and Canada. "
+            "A regulation game consists of four 12-minute quarters."
+        ),
+        "metadata": {
+            "title": "Basketball",
+            "category": "Sports",
+            "source": "NBA History",
+            "year": 2023,
+        },
+    },
+    {
+        "id": "sports_003",
+        "text": (
+            "The Olympic Games originated in ancient Greece around 776 BC and were revived in 1896. "
+            "The modern Olympics feature summer and winter editions, with over 200 nations participating. "
+            "The five interlocking rings represent the unity of the five inhabited continents."
+        ),
+        "metadata": {
+            "title": "Olympic Games",
+            "category": "Sports",
+            "source": "IOC",
+            "year": 2024,
+        },
+    },
+    {
+        "id": "sports_004",
+        "text": (
+            "Tennis Grand Slams are the four most prestigious tournaments: Wimbledon, the US Open, "
+            "the French Open, and the Australian Open. Winning all four in a single calendar year "
+            "is called a Grand Slam — achieved only three times in men's singles in the Open Era."
+        ),
+        "metadata": {
+            "title": "Tennis Grand Slams",
+            "category": "Sports",
+            "source": "ATP Tour",
+            "year": 2023,
+        },
+    },
+    {
+        "id": "sports_005",
+        "text": (
+            "Marathon running covers the classic distance of 42.195 kilometres. The event commemorates "
+            "the legendary run of a Greek soldier from Marathon to Athens. Elite runners complete the "
+            "distance in just over two hours, while the world record stands at 2 hours and 35 seconds."
+        ),
+        "metadata": {
+            "title": "Marathon Running",
+            "category": "Sports",
+            "source": "World Athletics",
+            "year": 2023,
+        },
     },
 ]
 
-CATEGORIES = ["Space", "Animals", "Cooking", "Technology"]
+CATEGORIES = ["Space", "Animals", "Cooking", "Technology", "Sports"]
